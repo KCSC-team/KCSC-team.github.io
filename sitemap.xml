@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Every page of kcsc.vn that should appear in search results.
+
+  The site is served from this repository by GitHub Pages at the domain in
+  CNAME, so these are absolute https://kcsc.vn/ URLs - a sitemap may only list
+  URLs on its own host, and the github.io address 301s here.
+
+  Four pages, listed once each:
+
+  - "/" rather than "/index.html". GitHub Pages serves both, and listing both
+    would offer search engines two URLs for one page.
+  - "/about.html" rather than "/about". GitHub Pages also answers the
+    extensionless form with the identical page, so the same choice applies;
+    .html is the form the site's own navigation links to, so it is the one
+    that already collects links.
+
+  <lastmod> is each file's last real commit date, not the date this file was
+  written. A lastmod that claims a change which did not happen is worse than
+  none at all: search engines compare it against what they fetch, and once the
+  value proves unreliable they discount it for the whole sitemap. Update the
+  date for a page when you change that page, or leave the line out.
+
+  No <priority> or <changefreq>: Google ignores both, and they are two more
+  things to get wrong.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kcsc.vn/</loc>
+    <lastmod>2026-02-06T16:30:10+07:00</lastmod>
+  </url>
+  <url>
+    <loc>https://kcsc.vn/about.html</loc>
+    <lastmod>2025-12-26T00:27:33+07:00</lastmod>
+  </url>
+  <url>
+    <loc>https://kcsc.vn/members.html</loc>
+    <lastmod>2025-12-20T13:56:00+07:00</lastmod>
+  </url>
+  <url>
+    <loc>https://kcsc.vn/achievement.html</loc>
+    <lastmod>2025-12-02T20:03:32+07:00</lastmod>
+  </url>
+</urlset>

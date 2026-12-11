@@ -1,0 +1,28 @@
+# Points search engines at the sitemap. Nothing else.
+#
+# Read this before adding rules here.
+#
+# kcsc.vn is behind Cloudflare, and Cloudflare is currently serving a MANAGED
+# robots.txt for this site - the block marked "BEGIN/END Cloudflare Managed
+# content" that you see at https://kcsc.vn/robots.txt. It sets
+# Content-Signal: search=yes,ai-train=no,use=reference and disallows about
+# thirty AI training crawlers (GPTBot, ClaudeBot, CCBot, Bytespider,
+# Google-Extended and the rest). That block is NOT in this repository; it is
+# injected at the edge, and it is the club's protection against having the
+# site scraped for model training.
+#
+# So this file deliberately contains no User-agent group at all. A Sitemap
+# line is independent of user-agent groups in the robots.txt specification,
+# which lets it sit alongside the managed block instead of competing with it.
+# Adding crawler rules here instead of in the Cloudflare dashboard risks
+# ending up with two sets of rules that disagree, and the stricter one wins in
+# ways that are hard to predict.
+#
+# After this is live, check https://kcsc.vn/robots.txt and confirm that BOTH
+# the Cloudflare managed block and the Sitemap line below are present. If the
+# Sitemap line does not appear, Cloudflare is replacing the origin file rather
+# than appending to it - in that case add the sitemap through the Cloudflare
+# robots.txt manager, or just submit it once in Google Search Console, which
+# does not depend on robots.txt at all.
+
+Sitemap: https://kcsc.vn/sitemap.xml
